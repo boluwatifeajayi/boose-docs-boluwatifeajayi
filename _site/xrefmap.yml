@@ -1,0 +1,780 @@
+### YamlMime:XRefMap
+sorted: true
+references:
+- uid: BooseInterpreter
+  name: BooseInterpreter
+  href: api/BooseInterpreter.html
+  commentId: N:BooseInterpreter
+  fullName: BooseInterpreter
+  nameWithType: BooseInterpreter
+- uid: BooseInterpreter.AppCircle
+  name: AppCircle
+  href: api/BooseInterpreter.AppCircle.html
+  commentId: T:BooseInterpreter.AppCircle
+  fullName: BooseInterpreter.AppCircle
+  nameWithType: AppCircle
+- uid: BooseInterpreter.AppCircle.Compile
+  name: Compile()
+  href: api/BooseInterpreter.AppCircle.html#BooseInterpreter_AppCircle_Compile
+  commentId: M:BooseInterpreter.AppCircle.Compile
+  fullName: BooseInterpreter.AppCircle.Compile()
+  nameWithType: AppCircle.Compile()
+- uid: BooseInterpreter.AppCircle.Compile*
+  name: Compile
+  href: api/BooseInterpreter.AppCircle.html#BooseInterpreter_AppCircle_Compile_
+  commentId: Overload:BooseInterpreter.AppCircle.Compile
+  isSpec: "True"
+  fullName: BooseInterpreter.AppCircle.Compile
+  nameWithType: AppCircle.Compile
+- uid: BooseInterpreter.AppCircle.Execute
+  name: Execute()
+  href: api/BooseInterpreter.AppCircle.html#BooseInterpreter_AppCircle_Execute
+  commentId: M:BooseInterpreter.AppCircle.Execute
+  fullName: BooseInterpreter.AppCircle.Execute()
+  nameWithType: AppCircle.Execute()
+- uid: BooseInterpreter.AppCircle.Execute*
+  name: Execute
+  href: api/BooseInterpreter.AppCircle.html#BooseInterpreter_AppCircle_Execute_
+  commentId: Overload:BooseInterpreter.AppCircle.Execute
+  isSpec: "True"
+  fullName: BooseInterpreter.AppCircle.Execute
+  nameWithType: AppCircle.Execute
+- uid: BooseInterpreter.AppCommandFactory
+  name: AppCommandFactory
+  href: api/BooseInterpreter.AppCommandFactory.html
+  commentId: T:BooseInterpreter.AppCommandFactory
+  fullName: BooseInterpreter.AppCommandFactory
+  nameWithType: AppCommandFactory
+- uid: BooseInterpreter.AppCommandFactory.#ctor
+  name: AppCommandFactory()
+  href: api/BooseInterpreter.AppCommandFactory.html#BooseInterpreter_AppCommandFactory__ctor
+  commentId: M:BooseInterpreter.AppCommandFactory.#ctor
+  name.vb: New()
+  fullName: BooseInterpreter.AppCommandFactory.AppCommandFactory()
+  fullName.vb: BooseInterpreter.AppCommandFactory.New()
+  nameWithType: AppCommandFactory.AppCommandFactory()
+  nameWithType.vb: AppCommandFactory.New()
+- uid: BooseInterpreter.AppCommandFactory.#ctor*
+  name: AppCommandFactory
+  href: api/BooseInterpreter.AppCommandFactory.html#BooseInterpreter_AppCommandFactory__ctor_
+  commentId: Overload:BooseInterpreter.AppCommandFactory.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BooseInterpreter.AppCommandFactory.AppCommandFactory
+  fullName.vb: BooseInterpreter.AppCommandFactory.New
+  nameWithType: AppCommandFactory.AppCommandFactory
+  nameWithType.vb: AppCommandFactory.New
+- uid: BooseInterpreter.AppCommandFactory.MakeCommand(System.String)
+  name: MakeCommand(string)
+  href: api/BooseInterpreter.AppCommandFactory.html#BooseInterpreter_AppCommandFactory_MakeCommand_System_String_
+  commentId: M:BooseInterpreter.AppCommandFactory.MakeCommand(System.String)
+  name.vb: MakeCommand(String)
+  fullName: BooseInterpreter.AppCommandFactory.MakeCommand(string)
+  fullName.vb: BooseInterpreter.AppCommandFactory.MakeCommand(String)
+  nameWithType: AppCommandFactory.MakeCommand(string)
+  nameWithType.vb: AppCommandFactory.MakeCommand(String)
+- uid: BooseInterpreter.AppCommandFactory.MakeCommand*
+  name: MakeCommand
+  href: api/BooseInterpreter.AppCommandFactory.html#BooseInterpreter_AppCommandFactory_MakeCommand_
+  commentId: Overload:BooseInterpreter.AppCommandFactory.MakeCommand
+  isSpec: "True"
+  fullName: BooseInterpreter.AppCommandFactory.MakeCommand
+  nameWithType: AppCommandFactory.MakeCommand
+- uid: BooseInterpreter.AppMoveTo
+  name: AppMoveTo
+  href: api/BooseInterpreter.AppMoveTo.html
+  commentId: T:BooseInterpreter.AppMoveTo
+  fullName: BooseInterpreter.AppMoveTo
+  nameWithType: AppMoveTo
+- uid: BooseInterpreter.AppMoveTo.Compile
+  name: Compile()
+  href: api/BooseInterpreter.AppMoveTo.html#BooseInterpreter_AppMoveTo_Compile
+  commentId: M:BooseInterpreter.AppMoveTo.Compile
+  fullName: BooseInterpreter.AppMoveTo.Compile()
+  nameWithType: AppMoveTo.Compile()
+- uid: BooseInterpreter.AppMoveTo.Compile*
+  name: Compile
+  href: api/BooseInterpreter.AppMoveTo.html#BooseInterpreter_AppMoveTo_Compile_
+  commentId: Overload:BooseInterpreter.AppMoveTo.Compile
+  isSpec: "True"
+  fullName: BooseInterpreter.AppMoveTo.Compile
+  nameWithType: AppMoveTo.Compile
+- uid: BooseInterpreter.AppMoveTo.Execute
+  name: Execute()
+  href: api/BooseInterpreter.AppMoveTo.html#BooseInterpreter_AppMoveTo_Execute
+  commentId: M:BooseInterpreter.AppMoveTo.Execute
+  fullName: BooseInterpreter.AppMoveTo.Execute()
+  nameWithType: AppMoveTo.Execute()
+- uid: BooseInterpreter.AppMoveTo.Execute*
+  name: Execute
+  href: api/BooseInterpreter.AppMoveTo.html#BooseInterpreter_AppMoveTo_Execute_
+  commentId: Overload:BooseInterpreter.AppMoveTo.Execute
+  isSpec: "True"
+  fullName: BooseInterpreter.AppMoveTo.Execute
+  nameWithType: AppMoveTo.Execute
+- uid: BooseInterpreter.AppRect
+  name: AppRect
+  href: api/BooseInterpreter.AppRect.html
+  commentId: T:BooseInterpreter.AppRect
+  fullName: BooseInterpreter.AppRect
+  nameWithType: AppRect
+- uid: BooseInterpreter.AppRect.Compile
+  name: Compile()
+  href: api/BooseInterpreter.AppRect.html#BooseInterpreter_AppRect_Compile
+  commentId: M:BooseInterpreter.AppRect.Compile
+  fullName: BooseInterpreter.AppRect.Compile()
+  nameWithType: AppRect.Compile()
+- uid: BooseInterpreter.AppRect.Compile*
+  name: Compile
+  href: api/BooseInterpreter.AppRect.html#BooseInterpreter_AppRect_Compile_
+  commentId: Overload:BooseInterpreter.AppRect.Compile
+  isSpec: "True"
+  fullName: BooseInterpreter.AppRect.Compile
+  nameWithType: AppRect.Compile
+- uid: BooseInterpreter.AppRect.Execute
+  name: Execute()
+  href: api/BooseInterpreter.AppRect.html#BooseInterpreter_AppRect_Execute
+  commentId: M:BooseInterpreter.AppRect.Execute
+  fullName: BooseInterpreter.AppRect.Execute()
+  nameWithType: AppRect.Execute()
+- uid: BooseInterpreter.AppRect.Execute*
+  name: Execute
+  href: api/BooseInterpreter.AppRect.html#BooseInterpreter_AppRect_Execute_
+  commentId: Overload:BooseInterpreter.AppRect.Execute
+  isSpec: "True"
+  fullName: BooseInterpreter.AppRect.Execute
+  nameWithType: AppRect.Execute
+- uid: BooseInterpreter.BooseEngine
+  name: BooseEngine
+  href: api/BooseInterpreter.BooseEngine.html
+  commentId: T:BooseInterpreter.BooseEngine
+  fullName: BooseInterpreter.BooseEngine
+  nameWithType: BooseEngine
+- uid: BooseInterpreter.BooseEngine.Instance
+  name: Instance
+  href: api/BooseInterpreter.BooseEngine.html#BooseInterpreter_BooseEngine_Instance
+  commentId: P:BooseInterpreter.BooseEngine.Instance
+  fullName: BooseInterpreter.BooseEngine.Instance
+  nameWithType: BooseEngine.Instance
+- uid: BooseInterpreter.BooseEngine.Instance*
+  name: Instance
+  href: api/BooseInterpreter.BooseEngine.html#BooseInterpreter_BooseEngine_Instance_
+  commentId: Overload:BooseInterpreter.BooseEngine.Instance
+  isSpec: "True"
+  fullName: BooseInterpreter.BooseEngine.Instance
+  nameWithType: BooseEngine.Instance
+- uid: BooseInterpreter.BooseEngine.Run(System.String,BOOSE.ICanvas,System.Action{System.String})
+  name: Run(string, ICanvas, Action<string>)
+  href: api/BooseInterpreter.BooseEngine.html#BooseInterpreter_BooseEngine_Run_System_String_BOOSE_ICanvas_System_Action_System_String__
+  commentId: M:BooseInterpreter.BooseEngine.Run(System.String,BOOSE.ICanvas,System.Action{System.String})
+  name.vb: Run(String, ICanvas, Action(Of String))
+  fullName: BooseInterpreter.BooseEngine.Run(string, BOOSE.ICanvas, System.Action<string>)
+  fullName.vb: BooseInterpreter.BooseEngine.Run(String, BOOSE.ICanvas, System.Action(Of String))
+  nameWithType: BooseEngine.Run(string, ICanvas, Action<string>)
+  nameWithType.vb: BooseEngine.Run(String, ICanvas, Action(Of String))
+- uid: BooseInterpreter.BooseEngine.Run*
+  name: Run
+  href: api/BooseInterpreter.BooseEngine.html#BooseInterpreter_BooseEngine_Run_
+  commentId: Overload:BooseInterpreter.BooseEngine.Run
+  isSpec: "True"
+  fullName: BooseInterpreter.BooseEngine.Run
+  nameWithType: BooseEngine.Run
+- uid: BooseInterpreter.CanvasSurface
+  name: CanvasSurface
+  href: api/BooseInterpreter.CanvasSurface.html
+  commentId: T:BooseInterpreter.CanvasSurface
+  fullName: BooseInterpreter.CanvasSurface
+  nameWithType: CanvasSurface
+- uid: BooseInterpreter.CanvasSurface.#ctor(System.Int32,System.Int32)
+  name: CanvasSurface(int, int)
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface__ctor_System_Int32_System_Int32_
+  commentId: M:BooseInterpreter.CanvasSurface.#ctor(System.Int32,System.Int32)
+  name.vb: New(Integer, Integer)
+  fullName: BooseInterpreter.CanvasSurface.CanvasSurface(int, int)
+  fullName.vb: BooseInterpreter.CanvasSurface.New(Integer, Integer)
+  nameWithType: CanvasSurface.CanvasSurface(int, int)
+  nameWithType.vb: CanvasSurface.New(Integer, Integer)
+- uid: BooseInterpreter.CanvasSurface.#ctor*
+  name: CanvasSurface
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface__ctor_
+  commentId: Overload:BooseInterpreter.CanvasSurface.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BooseInterpreter.CanvasSurface.CanvasSurface
+  fullName.vb: BooseInterpreter.CanvasSurface.New
+  nameWithType: CanvasSurface.CanvasSurface
+  nameWithType.vb: CanvasSurface.New
+- uid: BooseInterpreter.CanvasSurface.Circle(System.Int32)
+  name: Circle(int)
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_Circle_System_Int32_
+  commentId: M:BooseInterpreter.CanvasSurface.Circle(System.Int32)
+  name.vb: Circle(Integer)
+  fullName: BooseInterpreter.CanvasSurface.Circle(int)
+  fullName.vb: BooseInterpreter.CanvasSurface.Circle(Integer)
+  nameWithType: CanvasSurface.Circle(int)
+  nameWithType.vb: CanvasSurface.Circle(Integer)
+- uid: BooseInterpreter.CanvasSurface.Circle*
+  name: Circle
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_Circle_
+  commentId: Overload:BooseInterpreter.CanvasSurface.Circle
+  isSpec: "True"
+  fullName: BooseInterpreter.CanvasSurface.Circle
+  nameWithType: CanvasSurface.Circle
+- uid: BooseInterpreter.CanvasSurface.Clear(System.Drawing.Color)
+  name: Clear(Color)
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_Clear_System_Drawing_Color_
+  commentId: M:BooseInterpreter.CanvasSurface.Clear(System.Drawing.Color)
+  fullName: BooseInterpreter.CanvasSurface.Clear(System.Drawing.Color)
+  nameWithType: CanvasSurface.Clear(Color)
+- uid: BooseInterpreter.CanvasSurface.Clear*
+  name: Clear
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_Clear_
+  commentId: Overload:BooseInterpreter.CanvasSurface.Clear
+  isSpec: "True"
+  fullName: BooseInterpreter.CanvasSurface.Clear
+  nameWithType: CanvasSurface.Clear
+- uid: BooseInterpreter.CanvasSurface.Dispose
+  name: Dispose()
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_Dispose
+  commentId: M:BooseInterpreter.CanvasSurface.Dispose
+  fullName: BooseInterpreter.CanvasSurface.Dispose()
+  nameWithType: CanvasSurface.Dispose()
+- uid: BooseInterpreter.CanvasSurface.Dispose*
+  name: Dispose
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_Dispose_
+  commentId: Overload:BooseInterpreter.CanvasSurface.Dispose
+  isSpec: "True"
+  fullName: BooseInterpreter.CanvasSurface.Dispose
+  nameWithType: CanvasSurface.Dispose
+- uid: BooseInterpreter.CanvasSurface.DrawTo(System.Int32,System.Int32)
+  name: DrawTo(int, int)
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_DrawTo_System_Int32_System_Int32_
+  commentId: M:BooseInterpreter.CanvasSurface.DrawTo(System.Int32,System.Int32)
+  name.vb: DrawTo(Integer, Integer)
+  fullName: BooseInterpreter.CanvasSurface.DrawTo(int, int)
+  fullName.vb: BooseInterpreter.CanvasSurface.DrawTo(Integer, Integer)
+  nameWithType: CanvasSurface.DrawTo(int, int)
+  nameWithType.vb: CanvasSurface.DrawTo(Integer, Integer)
+- uid: BooseInterpreter.CanvasSurface.DrawTo*
+  name: DrawTo
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_DrawTo_
+  commentId: Overload:BooseInterpreter.CanvasSurface.DrawTo
+  isSpec: "True"
+  fullName: BooseInterpreter.CanvasSurface.DrawTo
+  nameWithType: CanvasSurface.DrawTo
+- uid: BooseInterpreter.CanvasSurface.Image
+  name: Image
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_Image
+  commentId: P:BooseInterpreter.CanvasSurface.Image
+  fullName: BooseInterpreter.CanvasSurface.Image
+  nameWithType: CanvasSurface.Image
+- uid: BooseInterpreter.CanvasSurface.Image*
+  name: Image
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_Image_
+  commentId: Overload:BooseInterpreter.CanvasSurface.Image
+  isSpec: "True"
+  fullName: BooseInterpreter.CanvasSurface.Image
+  nameWithType: CanvasSurface.Image
+- uid: BooseInterpreter.CanvasSurface.MoveTo(System.Int32,System.Int32)
+  name: MoveTo(int, int)
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_MoveTo_System_Int32_System_Int32_
+  commentId: M:BooseInterpreter.CanvasSurface.MoveTo(System.Int32,System.Int32)
+  name.vb: MoveTo(Integer, Integer)
+  fullName: BooseInterpreter.CanvasSurface.MoveTo(int, int)
+  fullName.vb: BooseInterpreter.CanvasSurface.MoveTo(Integer, Integer)
+  nameWithType: CanvasSurface.MoveTo(int, int)
+  nameWithType.vb: CanvasSurface.MoveTo(Integer, Integer)
+- uid: BooseInterpreter.CanvasSurface.MoveTo*
+  name: MoveTo
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_MoveTo_
+  commentId: Overload:BooseInterpreter.CanvasSurface.MoveTo
+  isSpec: "True"
+  fullName: BooseInterpreter.CanvasSurface.MoveTo
+  nameWithType: CanvasSurface.MoveTo
+- uid: BooseInterpreter.CanvasSurface.Rect(System.Int32,System.Int32)
+  name: Rect(int, int)
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_Rect_System_Int32_System_Int32_
+  commentId: M:BooseInterpreter.CanvasSurface.Rect(System.Int32,System.Int32)
+  name.vb: Rect(Integer, Integer)
+  fullName: BooseInterpreter.CanvasSurface.Rect(int, int)
+  fullName.vb: BooseInterpreter.CanvasSurface.Rect(Integer, Integer)
+  nameWithType: CanvasSurface.Rect(int, int)
+  nameWithType.vb: CanvasSurface.Rect(Integer, Integer)
+- uid: BooseInterpreter.CanvasSurface.Rect*
+  name: Rect
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_Rect_
+  commentId: Overload:BooseInterpreter.CanvasSurface.Rect
+  isSpec: "True"
+  fullName: BooseInterpreter.CanvasSurface.Rect
+  nameWithType: CanvasSurface.Rect
+- uid: BooseInterpreter.CanvasSurface.SetPenColour(System.Int32,System.Int32,System.Int32)
+  name: SetPenColour(int, int, int)
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_SetPenColour_System_Int32_System_Int32_System_Int32_
+  commentId: M:BooseInterpreter.CanvasSurface.SetPenColour(System.Int32,System.Int32,System.Int32)
+  name.vb: SetPenColour(Integer, Integer, Integer)
+  fullName: BooseInterpreter.CanvasSurface.SetPenColour(int, int, int)
+  fullName.vb: BooseInterpreter.CanvasSurface.SetPenColour(Integer, Integer, Integer)
+  nameWithType: CanvasSurface.SetPenColour(int, int, int)
+  nameWithType.vb: CanvasSurface.SetPenColour(Integer, Integer, Integer)
+- uid: BooseInterpreter.CanvasSurface.SetPenColour*
+  name: SetPenColour
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_SetPenColour_
+  commentId: Overload:BooseInterpreter.CanvasSurface.SetPenColour
+  isSpec: "True"
+  fullName: BooseInterpreter.CanvasSurface.SetPenColour
+  nameWithType: CanvasSurface.SetPenColour
+- uid: BooseInterpreter.CanvasSurface.Write(System.String)
+  name: Write(string)
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_Write_System_String_
+  commentId: M:BooseInterpreter.CanvasSurface.Write(System.String)
+  name.vb: Write(String)
+  fullName: BooseInterpreter.CanvasSurface.Write(string)
+  fullName.vb: BooseInterpreter.CanvasSurface.Write(String)
+  nameWithType: CanvasSurface.Write(string)
+  nameWithType.vb: CanvasSurface.Write(String)
+- uid: BooseInterpreter.CanvasSurface.Write*
+  name: Write
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_Write_
+  commentId: Overload:BooseInterpreter.CanvasSurface.Write
+  isSpec: "True"
+  fullName: BooseInterpreter.CanvasSurface.Write
+  nameWithType: CanvasSurface.Write
+- uid: BooseInterpreter.CanvasSurface.Xpos
+  name: Xpos
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_Xpos
+  commentId: P:BooseInterpreter.CanvasSurface.Xpos
+  fullName: BooseInterpreter.CanvasSurface.Xpos
+  nameWithType: CanvasSurface.Xpos
+- uid: BooseInterpreter.CanvasSurface.Xpos*
+  name: Xpos
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_Xpos_
+  commentId: Overload:BooseInterpreter.CanvasSurface.Xpos
+  isSpec: "True"
+  fullName: BooseInterpreter.CanvasSurface.Xpos
+  nameWithType: CanvasSurface.Xpos
+- uid: BooseInterpreter.CanvasSurface.Ypos
+  name: Ypos
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_Ypos
+  commentId: P:BooseInterpreter.CanvasSurface.Ypos
+  fullName: BooseInterpreter.CanvasSurface.Ypos
+  nameWithType: CanvasSurface.Ypos
+- uid: BooseInterpreter.CanvasSurface.Ypos*
+  name: Ypos
+  href: api/BooseInterpreter.CanvasSurface.html#BooseInterpreter_CanvasSurface_Ypos_
+  commentId: Overload:BooseInterpreter.CanvasSurface.Ypos
+  isSpec: "True"
+  fullName: BooseInterpreter.CanvasSurface.Ypos
+  nameWithType: CanvasSurface.Ypos
+- uid: BooseInterpreter.Form1
+  name: Form1
+  href: api/BooseInterpreter.Form1.html
+  commentId: T:BooseInterpreter.Form1
+  fullName: BooseInterpreter.Form1
+  nameWithType: Form1
+- uid: BooseInterpreter.Form1.#ctor
+  name: Form1()
+  href: api/BooseInterpreter.Form1.html#BooseInterpreter_Form1__ctor
+  commentId: M:BooseInterpreter.Form1.#ctor
+  name.vb: New()
+  fullName: BooseInterpreter.Form1.Form1()
+  fullName.vb: BooseInterpreter.Form1.New()
+  nameWithType: Form1.Form1()
+  nameWithType.vb: Form1.New()
+- uid: BooseInterpreter.Form1.#ctor*
+  name: Form1
+  href: api/BooseInterpreter.Form1.html#BooseInterpreter_Form1__ctor_
+  commentId: Overload:BooseInterpreter.Form1.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BooseInterpreter.Form1.Form1
+  fullName.vb: BooseInterpreter.Form1.New
+  nameWithType: Form1.Form1
+  nameWithType.vb: Form1.New
+- uid: BooseInterpreter.Form1.Dispose(System.Boolean)
+  name: Dispose(bool)
+  href: api/BooseInterpreter.Form1.html#BooseInterpreter_Form1_Dispose_System_Boolean_
+  commentId: M:BooseInterpreter.Form1.Dispose(System.Boolean)
+  name.vb: Dispose(Boolean)
+  fullName: BooseInterpreter.Form1.Dispose(bool)
+  fullName.vb: BooseInterpreter.Form1.Dispose(Boolean)
+  nameWithType: Form1.Dispose(bool)
+  nameWithType.vb: Form1.Dispose(Boolean)
+- uid: BooseInterpreter.Form1.Dispose*
+  name: Dispose
+  href: api/BooseInterpreter.Form1.html#BooseInterpreter_Form1_Dispose_
+  commentId: Overload:BooseInterpreter.Form1.Dispose
+  isSpec: "True"
+  fullName: BooseInterpreter.Form1.Dispose
+  nameWithType: Form1.Dispose
+- uid: BooseInterpreter.PencolourCommand
+  name: PencolourCommand
+  href: api/BooseInterpreter.PencolourCommand.html
+  commentId: T:BooseInterpreter.PencolourCommand
+  fullName: BooseInterpreter.PencolourCommand
+  nameWithType: PencolourCommand
+- uid: BooseInterpreter.PencolourCommand.CheckParameters(System.String[])
+  name: CheckParameters(string[])
+  href: api/BooseInterpreter.PencolourCommand.html#BooseInterpreter_PencolourCommand_CheckParameters_System_String___
+  commentId: M:BooseInterpreter.PencolourCommand.CheckParameters(System.String[])
+  name.vb: CheckParameters(String())
+  fullName: BooseInterpreter.PencolourCommand.CheckParameters(string[])
+  fullName.vb: BooseInterpreter.PencolourCommand.CheckParameters(String())
+  nameWithType: PencolourCommand.CheckParameters(string[])
+  nameWithType.vb: PencolourCommand.CheckParameters(String())
+- uid: BooseInterpreter.PencolourCommand.CheckParameters*
+  name: CheckParameters
+  href: api/BooseInterpreter.PencolourCommand.html#BooseInterpreter_PencolourCommand_CheckParameters_
+  commentId: Overload:BooseInterpreter.PencolourCommand.CheckParameters
+  isSpec: "True"
+  fullName: BooseInterpreter.PencolourCommand.CheckParameters
+  nameWithType: PencolourCommand.CheckParameters
+- uid: BooseInterpreter.PencolourCommand.Compile
+  name: Compile()
+  href: api/BooseInterpreter.PencolourCommand.html#BooseInterpreter_PencolourCommand_Compile
+  commentId: M:BooseInterpreter.PencolourCommand.Compile
+  fullName: BooseInterpreter.PencolourCommand.Compile()
+  nameWithType: PencolourCommand.Compile()
+- uid: BooseInterpreter.PencolourCommand.Compile*
+  name: Compile
+  href: api/BooseInterpreter.PencolourCommand.html#BooseInterpreter_PencolourCommand_Compile_
+  commentId: Overload:BooseInterpreter.PencolourCommand.Compile
+  isSpec: "True"
+  fullName: BooseInterpreter.PencolourCommand.Compile
+  nameWithType: PencolourCommand.Compile
+- uid: BooseInterpreter.PencolourCommand.Execute
+  name: Execute()
+  href: api/BooseInterpreter.PencolourCommand.html#BooseInterpreter_PencolourCommand_Execute
+  commentId: M:BooseInterpreter.PencolourCommand.Execute
+  fullName: BooseInterpreter.PencolourCommand.Execute()
+  nameWithType: PencolourCommand.Execute()
+- uid: BooseInterpreter.PencolourCommand.Execute*
+  name: Execute
+  href: api/BooseInterpreter.PencolourCommand.html#BooseInterpreter_PencolourCommand_Execute_
+  commentId: Overload:BooseInterpreter.PencolourCommand.Execute
+  isSpec: "True"
+  fullName: BooseInterpreter.PencolourCommand.Execute
+  nameWithType: PencolourCommand.Execute
+- uid: BooseInterpreter.PencolourCommand.Set(BOOSE.StoredProgram,System.String)
+  name: Set(StoredProgram, string)
+  href: api/BooseInterpreter.PencolourCommand.html#BooseInterpreter_PencolourCommand_Set_BOOSE_StoredProgram_System_String_
+  commentId: M:BooseInterpreter.PencolourCommand.Set(BOOSE.StoredProgram,System.String)
+  name.vb: Set(StoredProgram, String)
+  fullName: BooseInterpreter.PencolourCommand.Set(BOOSE.StoredProgram, string)
+  fullName.vb: BooseInterpreter.PencolourCommand.Set(BOOSE.StoredProgram, String)
+  nameWithType: PencolourCommand.Set(StoredProgram, string)
+  nameWithType.vb: PencolourCommand.Set(StoredProgram, String)
+- uid: BooseInterpreter.PencolourCommand.Set*
+  name: Set
+  href: api/BooseInterpreter.PencolourCommand.html#BooseInterpreter_PencolourCommand_Set_
+  commentId: Overload:BooseInterpreter.PencolourCommand.Set
+  isSpec: "True"
+  fullName: BooseInterpreter.PencolourCommand.Set
+  nameWithType: PencolourCommand.Set
+- uid: BooseInterpreter.WinFormsCanvas
+  name: WinFormsCanvas
+  href: api/BooseInterpreter.WinFormsCanvas.html
+  commentId: T:BooseInterpreter.WinFormsCanvas
+  fullName: BooseInterpreter.WinFormsCanvas
+  nameWithType: WinFormsCanvas
+- uid: BooseInterpreter.WinFormsCanvas.#ctor(System.Int32,System.Int32)
+  name: WinFormsCanvas(int, int)
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas__ctor_System_Int32_System_Int32_
+  commentId: M:BooseInterpreter.WinFormsCanvas.#ctor(System.Int32,System.Int32)
+  name.vb: New(Integer, Integer)
+  fullName: BooseInterpreter.WinFormsCanvas.WinFormsCanvas(int, int)
+  fullName.vb: BooseInterpreter.WinFormsCanvas.New(Integer, Integer)
+  nameWithType: WinFormsCanvas.WinFormsCanvas(int, int)
+  nameWithType.vb: WinFormsCanvas.New(Integer, Integer)
+- uid: BooseInterpreter.WinFormsCanvas.#ctor*
+  name: WinFormsCanvas
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas__ctor_
+  commentId: Overload:BooseInterpreter.WinFormsCanvas.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BooseInterpreter.WinFormsCanvas.WinFormsCanvas
+  fullName.vb: BooseInterpreter.WinFormsCanvas.New
+  nameWithType: WinFormsCanvas.WinFormsCanvas
+  nameWithType.vb: WinFormsCanvas.New
+- uid: BooseInterpreter.WinFormsCanvas.Circle(System.Int32,System.Boolean)
+  name: Circle(int, bool)
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Circle_System_Int32_System_Boolean_
+  commentId: M:BooseInterpreter.WinFormsCanvas.Circle(System.Int32,System.Boolean)
+  name.vb: Circle(Integer, Boolean)
+  fullName: BooseInterpreter.WinFormsCanvas.Circle(int, bool)
+  fullName.vb: BooseInterpreter.WinFormsCanvas.Circle(Integer, Boolean)
+  nameWithType: WinFormsCanvas.Circle(int, bool)
+  nameWithType.vb: WinFormsCanvas.Circle(Integer, Boolean)
+- uid: BooseInterpreter.WinFormsCanvas.Circle*
+  name: Circle
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Circle_
+  commentId: Overload:BooseInterpreter.WinFormsCanvas.Circle
+  isSpec: "True"
+  fullName: BooseInterpreter.WinFormsCanvas.Circle
+  nameWithType: WinFormsCanvas.Circle
+- uid: BooseInterpreter.WinFormsCanvas.Clear
+  name: Clear()
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Clear
+  commentId: M:BooseInterpreter.WinFormsCanvas.Clear
+  fullName: BooseInterpreter.WinFormsCanvas.Clear()
+  nameWithType: WinFormsCanvas.Clear()
+- uid: BooseInterpreter.WinFormsCanvas.Clear*
+  name: Clear
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Clear_
+  commentId: Overload:BooseInterpreter.WinFormsCanvas.Clear
+  isSpec: "True"
+  fullName: BooseInterpreter.WinFormsCanvas.Clear
+  nameWithType: WinFormsCanvas.Clear
+- uid: BooseInterpreter.WinFormsCanvas.Dispose
+  name: Dispose()
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Dispose
+  commentId: M:BooseInterpreter.WinFormsCanvas.Dispose
+  fullName: BooseInterpreter.WinFormsCanvas.Dispose()
+  nameWithType: WinFormsCanvas.Dispose()
+- uid: BooseInterpreter.WinFormsCanvas.Dispose*
+  name: Dispose
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Dispose_
+  commentId: Overload:BooseInterpreter.WinFormsCanvas.Dispose
+  isSpec: "True"
+  fullName: BooseInterpreter.WinFormsCanvas.Dispose
+  nameWithType: WinFormsCanvas.Dispose
+- uid: BooseInterpreter.WinFormsCanvas.DrawTo(System.Int32,System.Int32)
+  name: DrawTo(int, int)
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_DrawTo_System_Int32_System_Int32_
+  commentId: M:BooseInterpreter.WinFormsCanvas.DrawTo(System.Int32,System.Int32)
+  name.vb: DrawTo(Integer, Integer)
+  fullName: BooseInterpreter.WinFormsCanvas.DrawTo(int, int)
+  fullName.vb: BooseInterpreter.WinFormsCanvas.DrawTo(Integer, Integer)
+  nameWithType: WinFormsCanvas.DrawTo(int, int)
+  nameWithType.vb: WinFormsCanvas.DrawTo(Integer, Integer)
+- uid: BooseInterpreter.WinFormsCanvas.DrawTo*
+  name: DrawTo
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_DrawTo_
+  commentId: Overload:BooseInterpreter.WinFormsCanvas.DrawTo
+  isSpec: "True"
+  fullName: BooseInterpreter.WinFormsCanvas.DrawTo
+  nameWithType: WinFormsCanvas.DrawTo
+- uid: BooseInterpreter.WinFormsCanvas.MoveTo(System.Int32,System.Int32)
+  name: MoveTo(int, int)
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_MoveTo_System_Int32_System_Int32_
+  commentId: M:BooseInterpreter.WinFormsCanvas.MoveTo(System.Int32,System.Int32)
+  name.vb: MoveTo(Integer, Integer)
+  fullName: BooseInterpreter.WinFormsCanvas.MoveTo(int, int)
+  fullName.vb: BooseInterpreter.WinFormsCanvas.MoveTo(Integer, Integer)
+  nameWithType: WinFormsCanvas.MoveTo(int, int)
+  nameWithType.vb: WinFormsCanvas.MoveTo(Integer, Integer)
+- uid: BooseInterpreter.WinFormsCanvas.MoveTo*
+  name: MoveTo
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_MoveTo_
+  commentId: Overload:BooseInterpreter.WinFormsCanvas.MoveTo
+  isSpec: "True"
+  fullName: BooseInterpreter.WinFormsCanvas.MoveTo
+  nameWithType: WinFormsCanvas.MoveTo
+- uid: BooseInterpreter.WinFormsCanvas.PenColour
+  name: PenColour
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_PenColour
+  commentId: P:BooseInterpreter.WinFormsCanvas.PenColour
+  fullName: BooseInterpreter.WinFormsCanvas.PenColour
+  nameWithType: WinFormsCanvas.PenColour
+- uid: BooseInterpreter.WinFormsCanvas.PenColour*
+  name: PenColour
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_PenColour_
+  commentId: Overload:BooseInterpreter.WinFormsCanvas.PenColour
+  isSpec: "True"
+  fullName: BooseInterpreter.WinFormsCanvas.PenColour
+  nameWithType: WinFormsCanvas.PenColour
+- uid: BooseInterpreter.WinFormsCanvas.Rect(System.Int32,System.Int32,System.Boolean)
+  name: Rect(int, int, bool)
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Rect_System_Int32_System_Int32_System_Boolean_
+  commentId: M:BooseInterpreter.WinFormsCanvas.Rect(System.Int32,System.Int32,System.Boolean)
+  name.vb: Rect(Integer, Integer, Boolean)
+  fullName: BooseInterpreter.WinFormsCanvas.Rect(int, int, bool)
+  fullName.vb: BooseInterpreter.WinFormsCanvas.Rect(Integer, Integer, Boolean)
+  nameWithType: WinFormsCanvas.Rect(int, int, bool)
+  nameWithType.vb: WinFormsCanvas.Rect(Integer, Integer, Boolean)
+- uid: BooseInterpreter.WinFormsCanvas.Rect*
+  name: Rect
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Rect_
+  commentId: Overload:BooseInterpreter.WinFormsCanvas.Rect
+  isSpec: "True"
+  fullName: BooseInterpreter.WinFormsCanvas.Rect
+  nameWithType: WinFormsCanvas.Rect
+- uid: BooseInterpreter.WinFormsCanvas.Reset
+  name: Reset()
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Reset
+  commentId: M:BooseInterpreter.WinFormsCanvas.Reset
+  fullName: BooseInterpreter.WinFormsCanvas.Reset()
+  nameWithType: WinFormsCanvas.Reset()
+- uid: BooseInterpreter.WinFormsCanvas.Reset*
+  name: Reset
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Reset_
+  commentId: Overload:BooseInterpreter.WinFormsCanvas.Reset
+  isSpec: "True"
+  fullName: BooseInterpreter.WinFormsCanvas.Reset
+  nameWithType: WinFormsCanvas.Reset
+- uid: BooseInterpreter.WinFormsCanvas.Set(System.Int32,System.Int32)
+  name: Set(int, int)
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Set_System_Int32_System_Int32_
+  commentId: M:BooseInterpreter.WinFormsCanvas.Set(System.Int32,System.Int32)
+  name.vb: Set(Integer, Integer)
+  fullName: BooseInterpreter.WinFormsCanvas.Set(int, int)
+  fullName.vb: BooseInterpreter.WinFormsCanvas.Set(Integer, Integer)
+  nameWithType: WinFormsCanvas.Set(int, int)
+  nameWithType.vb: WinFormsCanvas.Set(Integer, Integer)
+- uid: BooseInterpreter.WinFormsCanvas.Set*
+  name: Set
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Set_
+  commentId: Overload:BooseInterpreter.WinFormsCanvas.Set
+  isSpec: "True"
+  fullName: BooseInterpreter.WinFormsCanvas.Set
+  nameWithType: WinFormsCanvas.Set
+- uid: BooseInterpreter.WinFormsCanvas.SetColour(System.Int32,System.Int32,System.Int32)
+  name: SetColour(int, int, int)
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_SetColour_System_Int32_System_Int32_System_Int32_
+  commentId: M:BooseInterpreter.WinFormsCanvas.SetColour(System.Int32,System.Int32,System.Int32)
+  name.vb: SetColour(Integer, Integer, Integer)
+  fullName: BooseInterpreter.WinFormsCanvas.SetColour(int, int, int)
+  fullName.vb: BooseInterpreter.WinFormsCanvas.SetColour(Integer, Integer, Integer)
+  nameWithType: WinFormsCanvas.SetColour(int, int, int)
+  nameWithType.vb: WinFormsCanvas.SetColour(Integer, Integer, Integer)
+- uid: BooseInterpreter.WinFormsCanvas.SetColour*
+  name: SetColour
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_SetColour_
+  commentId: Overload:BooseInterpreter.WinFormsCanvas.SetColour
+  isSpec: "True"
+  fullName: BooseInterpreter.WinFormsCanvas.SetColour
+  nameWithType: WinFormsCanvas.SetColour
+- uid: BooseInterpreter.WinFormsCanvas.Tri(System.Int32,System.Int32)
+  name: Tri(int, int)
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Tri_System_Int32_System_Int32_
+  commentId: M:BooseInterpreter.WinFormsCanvas.Tri(System.Int32,System.Int32)
+  name.vb: Tri(Integer, Integer)
+  fullName: BooseInterpreter.WinFormsCanvas.Tri(int, int)
+  fullName.vb: BooseInterpreter.WinFormsCanvas.Tri(Integer, Integer)
+  nameWithType: WinFormsCanvas.Tri(int, int)
+  nameWithType.vb: WinFormsCanvas.Tri(Integer, Integer)
+- uid: BooseInterpreter.WinFormsCanvas.Tri*
+  name: Tri
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Tri_
+  commentId: Overload:BooseInterpreter.WinFormsCanvas.Tri
+  isSpec: "True"
+  fullName: BooseInterpreter.WinFormsCanvas.Tri
+  nameWithType: WinFormsCanvas.Tri
+- uid: BooseInterpreter.WinFormsCanvas.WriteText(System.String)
+  name: WriteText(string)
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_WriteText_System_String_
+  commentId: M:BooseInterpreter.WinFormsCanvas.WriteText(System.String)
+  name.vb: WriteText(String)
+  fullName: BooseInterpreter.WinFormsCanvas.WriteText(string)
+  fullName.vb: BooseInterpreter.WinFormsCanvas.WriteText(String)
+  nameWithType: WinFormsCanvas.WriteText(string)
+  nameWithType.vb: WinFormsCanvas.WriteText(String)
+- uid: BooseInterpreter.WinFormsCanvas.WriteText*
+  name: WriteText
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_WriteText_
+  commentId: Overload:BooseInterpreter.WinFormsCanvas.WriteText
+  isSpec: "True"
+  fullName: BooseInterpreter.WinFormsCanvas.WriteText
+  nameWithType: WinFormsCanvas.WriteText
+- uid: BooseInterpreter.WinFormsCanvas.Xpos
+  name: Xpos
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Xpos
+  commentId: P:BooseInterpreter.WinFormsCanvas.Xpos
+  fullName: BooseInterpreter.WinFormsCanvas.Xpos
+  nameWithType: WinFormsCanvas.Xpos
+- uid: BooseInterpreter.WinFormsCanvas.Xpos*
+  name: Xpos
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Xpos_
+  commentId: Overload:BooseInterpreter.WinFormsCanvas.Xpos
+  isSpec: "True"
+  fullName: BooseInterpreter.WinFormsCanvas.Xpos
+  nameWithType: WinFormsCanvas.Xpos
+- uid: BooseInterpreter.WinFormsCanvas.Ypos
+  name: Ypos
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Ypos
+  commentId: P:BooseInterpreter.WinFormsCanvas.Ypos
+  fullName: BooseInterpreter.WinFormsCanvas.Ypos
+  nameWithType: WinFormsCanvas.Ypos
+- uid: BooseInterpreter.WinFormsCanvas.Ypos*
+  name: Ypos
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_Ypos_
+  commentId: Overload:BooseInterpreter.WinFormsCanvas.Ypos
+  isSpec: "True"
+  fullName: BooseInterpreter.WinFormsCanvas.Ypos
+  nameWithType: WinFormsCanvas.Ypos
+- uid: BooseInterpreter.WinFormsCanvas.getBitmap
+  name: getBitmap()
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_getBitmap
+  commentId: M:BooseInterpreter.WinFormsCanvas.getBitmap
+  fullName: BooseInterpreter.WinFormsCanvas.getBitmap()
+  nameWithType: WinFormsCanvas.getBitmap()
+- uid: BooseInterpreter.WinFormsCanvas.getBitmap*
+  name: getBitmap
+  href: api/BooseInterpreter.WinFormsCanvas.html#BooseInterpreter_WinFormsCanvas_getBitmap_
+  commentId: Overload:BooseInterpreter.WinFormsCanvas.getBitmap
+  isSpec: "True"
+  fullName: BooseInterpreter.WinFormsCanvas.getBitmap
+  nameWithType: WinFormsCanvas.getBitmap
+- uid: BooseInterpreter.WriteTextCommand
+  name: WriteTextCommand
+  href: api/BooseInterpreter.WriteTextCommand.html
+  commentId: T:BooseInterpreter.WriteTextCommand
+  fullName: BooseInterpreter.WriteTextCommand
+  nameWithType: WriteTextCommand
+- uid: BooseInterpreter.WriteTextCommand.CheckParameters(System.String[])
+  name: CheckParameters(string[])
+  href: api/BooseInterpreter.WriteTextCommand.html#BooseInterpreter_WriteTextCommand_CheckParameters_System_String___
+  commentId: M:BooseInterpreter.WriteTextCommand.CheckParameters(System.String[])
+  name.vb: CheckParameters(String())
+  fullName: BooseInterpreter.WriteTextCommand.CheckParameters(string[])
+  fullName.vb: BooseInterpreter.WriteTextCommand.CheckParameters(String())
+  nameWithType: WriteTextCommand.CheckParameters(string[])
+  nameWithType.vb: WriteTextCommand.CheckParameters(String())
+- uid: BooseInterpreter.WriteTextCommand.CheckParameters*
+  name: CheckParameters
+  href: api/BooseInterpreter.WriteTextCommand.html#BooseInterpreter_WriteTextCommand_CheckParameters_
+  commentId: Overload:BooseInterpreter.WriteTextCommand.CheckParameters
+  isSpec: "True"
+  fullName: BooseInterpreter.WriteTextCommand.CheckParameters
+  nameWithType: WriteTextCommand.CheckParameters
+- uid: BooseInterpreter.WriteTextCommand.Compile
+  name: Compile()
+  href: api/BooseInterpreter.WriteTextCommand.html#BooseInterpreter_WriteTextCommand_Compile
+  commentId: M:BooseInterpreter.WriteTextCommand.Compile
+  fullName: BooseInterpreter.WriteTextCommand.Compile()
+  nameWithType: WriteTextCommand.Compile()
+- uid: BooseInterpreter.WriteTextCommand.Compile*
+  name: Compile
+  href: api/BooseInterpreter.WriteTextCommand.html#BooseInterpreter_WriteTextCommand_Compile_
+  commentId: Overload:BooseInterpreter.WriteTextCommand.Compile
+  isSpec: "True"
+  fullName: BooseInterpreter.WriteTextCommand.Compile
+  nameWithType: WriteTextCommand.Compile
+- uid: BooseInterpreter.WriteTextCommand.Execute
+  name: Execute()
+  href: api/BooseInterpreter.WriteTextCommand.html#BooseInterpreter_WriteTextCommand_Execute
+  commentId: M:BooseInterpreter.WriteTextCommand.Execute
+  fullName: BooseInterpreter.WriteTextCommand.Execute()
+  nameWithType: WriteTextCommand.Execute()
+- uid: BooseInterpreter.WriteTextCommand.Execute*
+  name: Execute
+  href: api/BooseInterpreter.WriteTextCommand.html#BooseInterpreter_WriteTextCommand_Execute_
+  commentId: Overload:BooseInterpreter.WriteTextCommand.Execute
+  isSpec: "True"
+  fullName: BooseInterpreter.WriteTextCommand.Execute
+  nameWithType: WriteTextCommand.Execute
+- uid: BooseInterpreter.WriteTextCommand.Set(BOOSE.StoredProgram,System.String)
+  name: Set(StoredProgram, string)
+  href: api/BooseInterpreter.WriteTextCommand.html#BooseInterpreter_WriteTextCommand_Set_BOOSE_StoredProgram_System_String_
+  commentId: M:BooseInterpreter.WriteTextCommand.Set(BOOSE.StoredProgram,System.String)
+  name.vb: Set(StoredProgram, String)
+  fullName: BooseInterpreter.WriteTextCommand.Set(BOOSE.StoredProgram, string)
+  fullName.vb: BooseInterpreter.WriteTextCommand.Set(BOOSE.StoredProgram, String)
+  nameWithType: WriteTextCommand.Set(StoredProgram, string)
+  nameWithType.vb: WriteTextCommand.Set(StoredProgram, String)
+- uid: BooseInterpreter.WriteTextCommand.Set*
+  name: Set
+  href: api/BooseInterpreter.WriteTextCommand.html#BooseInterpreter_WriteTextCommand_Set_
+  commentId: Overload:BooseInterpreter.WriteTextCommand.Set
+  isSpec: "True"
+  fullName: BooseInterpreter.WriteTextCommand.Set
+  nameWithType: WriteTextCommand.Set
