@@ -1,0 +1,242 @@
+{
+  "source_base_path": "C:/Users/c7622639/source/repos/ase-boose-assignment-boluwatifeajayi/BooseInterpreter",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseInterpreter.AppCircle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseInterpreter.AppCircle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseInterpreter.AppCircle",
+      "Summary": "<p sourcefile=\"api/BooseInterpreter.AppCircle.yml\" sourcestartlinenumber=\"1\">Custom circle command that allows larger radii than BOOSE default.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseInterpreter.AppCommandFactory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseInterpreter.AppCommandFactory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseInterpreter.AppCommandFactory",
+      "Summary": "<p sourcefile=\"api/BooseInterpreter.AppCommandFactory.yml\" sourcestartlinenumber=\"1\">Custom command factory that provides replacements for basic drawing commands.\nFalls back to BOOSE.CommandFactory for standard commands.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseInterpreter.AppMoveTo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseInterpreter.AppMoveTo.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseInterpreter.AppMoveTo",
+      "Summary": "<p sourcefile=\"api/BooseInterpreter.AppMoveTo.yml\" sourcestartlinenumber=\"1\">Custom moveto command that allows larger values than BOOSE default.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseInterpreter.AppRect.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseInterpreter.AppRect.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseInterpreter.AppRect",
+      "Summary": "<p sourcefile=\"api/BooseInterpreter.AppRect.yml\" sourcestartlinenumber=\"1\">Custom rect command that allows larger dimensions than BOOSE default.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseInterpreter.BooseEngine.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseInterpreter.BooseEngine.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseInterpreter.BooseEngine",
+      "Summary": "<p sourcefile=\"api/BooseInterpreter.BooseEngine.yml\" sourcestartlinenumber=\"1\">Engine to parse and run BOOSE programs via BOOSE.dll.\nUses singleton pattern to ensure only one instance exists.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseInterpreter.CanvasSurface.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseInterpreter.CanvasSurface.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseInterpreter.CanvasSurface",
+      "Summary": "<p sourcefile=\"api/BooseInterpreter.CanvasSurface.yml\" sourcestartlinenumber=\"1\">Simple drawing surface used initially for demo rendering.\nBacked by a Bitmap and Graphics context.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseInterpreter.Form1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseInterpreter.Form1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseInterpreter.Form1",
+      "Summary": "<p sourcefile=\"api/BooseInterpreter.Form1.yml\" sourcestartlinenumber=\"1\">Main WinForms UI hosting the BOOSE interpreter: program input, canvas display, and logging.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseInterpreter.PencolourCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseInterpreter.PencolourCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseInterpreter.PencolourCommand",
+      "Summary": "<p sourcefile=\"api/BooseInterpreter.PencolourCommand.yml\" sourcestartlinenumber=\"1\">Custom pencolour command that supports named colors and RGB values.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseInterpreter.WinFormsCanvas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseInterpreter.WinFormsCanvas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseInterpreter.WinFormsCanvas",
+      "Summary": "<p sourcefile=\"api/BooseInterpreter.WinFormsCanvas.yml\" sourcestartlinenumber=\"1\">WinForms implementation of BOOSE.ICanvas backed by a Bitmap/Graphics.\nExposes the bitmap via getBitmap() for display in a PictureBox.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseInterpreter.WriteTextCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseInterpreter.WriteTextCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseInterpreter.WriteTextCommand",
+      "Summary": "<p sourcefile=\"api/BooseInterpreter.WriteTextCommand.yml\" sourcestartlinenumber=\"1\">Custom write command that renders text to the canvas.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BooseInterpreter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BooseInterpreter.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BooseInterpreter",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
