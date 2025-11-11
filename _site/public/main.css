@@ -1,0 +1,14 @@
+/* Personalization: Subtle student attribution appended to the navbar brand across the site.
+   Rationale: Using CSS ::after ensures we don't have to edit every generated HTML file.
+   It appears only on medium+ screens to remain unobtrusive on mobile. */
+@media (min-width: 768px) {
+  .navbar .navbar-brand::after {
+    content: " • Boluwatife Ajayi — 77622639 — ASE";
+    font-size: 0.8rem;
+    color: var(--bs-secondary-color);
+    margin-left: .5rem;
+    white-space: nowrap;
+  }
+}
+
+
